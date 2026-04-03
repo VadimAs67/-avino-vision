@@ -1,0 +1,24 @@
+{
+  "products": {
+    "1": {
+      "name": "Classic Transparent Blue Light Glasses",
+      "priceId": "price_1TI6A7DEUiHsxWiBhgBcCKwf"
+    },
+    "2": {
+      "name": "Everyday Blue Light Protection Glasses",
+      "priceId": "price_1TI6oFDEUiHsxWiBHaCYmcjh"
+    },
+    "3": {
+      "name": "Minimal Round Blue Light Glasses",
+      "priceId": "price_1TI6ocDEUiHsxWiB5ldyVzrH"
+    },
+    "4": {
+      "name": "Black Professional Office Glasses",
+      "priceId": "price_1TI6pIDEUiHsxWiBpC7iaj1E"
+    },
+    "5": {
+      "name": "Modern Champagne Frame Glasses",
+      "priceId": "price_1TI6pqDEUiHsxWiBdEW6CQSE"
+    }
+  }
+}
